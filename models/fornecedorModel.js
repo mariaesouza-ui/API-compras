@@ -9,7 +9,7 @@ export const fornecedores = [
         vcompras: 345000.00
     },
     {
-        fornecedor: "Maria Comercio Ltda",
+        fornecedor: "Luisa Costa Comercio Ltda",
         cnpj: "23.456.789/0001-03",
         grupo: "F2",
         vcompras: 250000.00
